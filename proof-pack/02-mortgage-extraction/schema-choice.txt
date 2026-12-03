@@ -1,0 +1,9 @@
+Schema excerpt: nullable optional income fields
+> C:\Users\Dell\Documents\Codex\2026-09-26\project-overview-project-overview-in-this-2\work\mortgage\mortgage_extractor\schema.py:7:Nullable fields use the union-type idiom (``type: ["<base>", "null"]``) so the
+  C:\Users\Dell\Documents\Codex\2026-09-26\project-overview-project-overview-in-this-2\work\mortgage\mortgage_extractor\schema.py:8:model can return ``null`` for absent fields rather than fabricating values.
+  C:\Users\Dell\Documents\Codex\2026-09-26\project-overview-project-overview-in-this-2\work\mortgage\mortgage_extractor\schema.py:9:Categorical fields that may grow over time use the ``enum + "other" + *_detail``
+> C:\Users\Dell\Documents\Codex\2026-09-26\project-overview-project-overview-in-this-2\work\mortgage\mortgage_extractor\schema.py:103:                    "base_monthly": {"type": ["number", "null"]},
+> C:\Users\Dell\Documents\Codex\2026-09-26\project-overview-project-overview-in-this-2\work\mortgage\mortgage_extractor\schema.py:104:                    "bonus_monthly": {"type": ["number", "null"]},
+> C:\Users\Dell\Documents\Codex\2026-09-26\project-overview-project-overview-in-this-2\work\mortgage\mortgage_extractor\schema.py:105:                    "bonus_ytd": {
+  C:\Users\Dell\Documents\Codex\2026-09-26\project-overview-project-overview-in-this-2\work\mortgage\mortgage_extractor\schema.py:106:                        "type": ["number", "null"],
+  C:\Users\Dell\Documents\Codex\2026-09-26\project-overview-project-overview-in-this-2\work\mortgage\mortgage_extractor\schema.py:107:                        "description": (

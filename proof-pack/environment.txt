@@ -1,0 +1,7 @@
+Operating system: Windows 10 Pro, DisplayVersion 26H2, build 26340.9577 (registry ProductName/DisplayVersion/CurrentBuild/UBR).
+Python: 3.12.14 (Codex bundled Python runtime; `python` was not on PATH).
+Run date: 2026-09-26.
+Environments: created a separate `.venv` in each final reference solution copy under `work\policy`, `work\mortgage`, and `work\supply`; installed each with `pip install -e ".[dev]"`.
+API access: no ANTHROPIC_API_KEY was present. Policy live pipeline and live-marked tests were therefore not run; used the project-prescribed offline routing test. Mortgage runs use `--mode replay`; supply-chain uses `--offline`.
+Supply-chain cache: `HF_HOME` and `HF_HUB_CACHE` redirected into `work\.hf-cache` because the default account-cache path was outside the writable workspace; the model then downloaded and tests passed.
+Supply-chain static-check dependency adjustment: NumPy 2.2.6 installed in the supply `.venv` because NumPy 2.5.3 stubs used Python 3.12-only syntax while the project config targets Python 3.11. Source files and `pyproject.toml` were not modified.
